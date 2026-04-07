@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jaemin Son | Economics Research</title>
+    <meta
+      name="description"
+      content="Academic website for Jaemin Son featuring publications, research themes, teaching and research experience, awards, and detailed coursework."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:title" content="Jaemin Son | Economics Research" />
+    <meta
+      property="og:description"
+      content="Academic website for Jaemin Son featuring publications, research themes, teaching and research experience, awards, and detailed coursework."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/preview-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="content.js"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brandName">Jaemin Son</a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Primary">
+          <a href="#about" data-nav-link>About</a>
+          <a href="#experience" data-nav-link>Academic Roles</a>
+          <a href="#projects" data-nav-link>Research</a>
+          <a href="#publications" data-nav-link>Publications</a>
+          <a href="#credentials" data-nav-link>Education</a>
+          <a href="#skills" data-nav-link>Skills</a>
+          <a href="#contact" data-nav-link>Contact</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+          <span class="theme-toggle__label">Theme</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="template-banner hidden" id="templateBanner"></section>
+
+      <section class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" id="heroKicker"></p>
+            <h1 id="heroName">Jaemin Son</h1>
+            <p class="headline" id="heroHeadline"></p>
+            <p class="intro" id="heroIntro"></p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact" id="contactButton">Get in touch</a>
+              <a class="btn btn-secondary hidden" href="#" id="cvButton" target="_blank" rel="noreferrer">
+                Download CV
+              </a>
+              <button class="btn btn-ghost hidden" id="copyEmailButton" type="button">Copy email</button>
+            </div>
+
+            <ul class="social-list" id="socialLinks" aria-label="External links"></ul>
+          </div>
+
+          <aside class="hero-panel" aria-label="Profile summary">
+            <div class="profile-card card">
+              <div class="avatar-shell">
+                <div class="avatar" id="avatarWrap">
+                  <span id="avatarInitials">JS</span>
+                </div>
+              </div>
+              <div class="profile-content">
+                <span class="status-pill hidden" id="statusPill"></span>
+                <ul class="quick-facts" id="quickFacts"></ul>
+              </div>
+            </div>
+
+            <div class="stats-grid" id="statsGrid"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container section-head two-col-head">
+          <div>
+            <p class="section-kicker" id="aboutKicker">Profile</p>
+            <h2 id="aboutTitle">About</h2>
+          </div>
+          <p class="section-lead" id="aboutLead"></p>
+        </div>
+
+        <div class="container about-grid">
+          <div class="card prose-card">
+            <div class="stack" id="aboutParagraphs"></div>
+          </div>
+
+          <div class="focus-grid" id="focusGrid"></div>
+        </div>
+      </section>
+
+      <section class="section alt" id="experience">
+        <div class="container section-head">
+          <p class="section-kicker">Academic Roles</p>
+          <h2>Teaching, Research & Conferences</h2>
+          <p class="section-lead">Teaching assistantships, research assistance, and conference presentation activity.</p>
+        </div>
+
+        <div class="container timeline" id="experienceList"></div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container section-head">
+          <p class="section-kicker">Research Agenda</p>
+          <h2>Research Themes</h2>
+          <p class="section-lead">Representative topics across monetary economics, financial economics, and information economics.</p>
+        </div>
+
+        <div class="container card-grid" id="projectsGrid"></div>
+      </section>
+
+      <section class="section alt hidden" id="publications">
+        <div class="container section-head">
+          <p class="section-kicker">Output</p>
+          <h2>Publications & Working Paper</h2>
+          <p class="section-lead">Journal publications and the current working paper listed in the CV.</p>
+        </div>
+
+        <div class="container publication-list" id="publicationsList"></div>
+      </section>
+
+      <section class="section" id="credentials">
+        <div class="container section-head">
+          <p class="section-kicker">Education</p>
+          <h2>Education & Awards</h2>
+          <p class="section-lead">Degrees, academic performance, and selected scholarships and honors.</p>
+        </div>
+
+        <div class="container credentials-grid">
+          <div>
+            <h3 class="subsection-title">Education</h3>
+            <div class="stack" id="educationList"></div>
+          </div>
+
+          <div>
+            <h3 class="subsection-title">Awards & Scholarships</h3>
+            <div class="stack" id="awardsList"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="skills">
+        <div class="container section-head">
+          <p class="section-kicker">Capabilities</p>
+          <h2>Skills & Training</h2>
+          <p class="section-lead">Research interests, programming tools, languages, and selected quantitative preparation.</p>
+        </div>
+
+        <div class="container skills-grid" id="skillsGrid"></div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-card card">
+            <div>
+              <p class="section-kicker">Contact</p>
+              <h2 id="contactTitle">Let’s connect</h2>
+              <p class="section-lead" id="contactDescription"></p>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="#" id="contactEmailLink">Send email</a>
+              <div class="contact-meta stack">
+                <span id="contactLocation"></span>
+                <span id="contactAvailability"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p id="footerNote"></p>
+        <p>© <span id="footerYear"></span> <span id="footerName">Jaemin Son</span></p>
+      </div>
+    </footer>
+  </body>
+</html>
